@@ -1,5 +1,3 @@
 # Hello There!
-My name is Enzo, I am a Brazillian developer residing in Peru
-* 🖥️ I have large management of languages such as Python, HTML, CSS, JavaScript, Java and C#
-* 🔭 Currently working on a program to help students manage universities
-* 📖 Coursing through the International Baccalaureate
+My name is Enzo, I am a Brazilian developer residing in Waterloo
+* 📖 Coursing through the Computer Science at the University of Waterloo
